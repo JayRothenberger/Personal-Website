@@ -9,8 +9,9 @@ deployed on Heroku.
 - `personal/templates/personal/`: the pages. `base.html` holds the shared layout.
 - `personal/static/orrery/`: the live voxel solar system drawn behind every page (wasm +
   WebGL2). Built artifacts only; the source is `~/abattler/orrery` (see its README to rebuild).
-- `personal/static/`: images and the CV and resume PDFs. To update a PDF, replace the file
-  here and keep the same name, so `/static/<name>.pdf` links keep working.
+- `typst/`: Typst sources (`cv.typ`, `resume.typ`, and shared `template.typ`) for the CV and resume.
+- `personal/static/`: images and the compiled CV and resume PDFs (`CV_Jay_Rothenberger.pdf`, `Resume_Jay_Rothenberger.pdf`).
+- `tools/build_docs.py`: compiles `typst/cv.typ` and `typst/resume.typ` into both the static PDFs and the web-rendered HTML partials (`personal/templates/personal/_cv_content.html`, `_resume_content.html`). Run `python3 tools/build_docs.py` after editing either `.typ` file (requires `typst`).
 - `tools/favicon.py`: makes `favicon.ico` and `apple-touch-icon.png`, an MS Paint style
   portrait from `me.jpg`. Run `python3 tools/favicon.py` after changing the photo.
 
