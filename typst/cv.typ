@@ -104,7 +104,7 @@
 #year-group("2026")[
   - #pub(
       "Predicting Forecast Error for the HRRR Using LSTM Neural Networks: A Comparative Study Using New York and Oklahoma State Mesonets",
-      [David Aaron Evans, Kara J. Sulia, Nick P. Bassill, Chris D. Thorncroft, *Jay C. Rothenberger*, Lauriana C. Gaudet],
+      [D. Aaron Evans, *Jay C. Rothenberger*, Kara J. Sulia, Chris D. Thorncroft, Nick P. Bassill],
       venue: "Weather and Forecasting (Accepted, Nov. 2026)",
     )
   - #pub(
@@ -136,8 +136,6 @@
       "CLPIPS: Calibrating Perceptual Similarity to Human Judgments in Iterative Image Regeneration",
       [Khoi Trinh, *Jay C. Rothenberger*, Scott Seidenberger, Dimitrios I. Diochnos, Anindya Maiti],
       venue: "Transactions on Machine Learning Research (TMLR) — Under Review",
-      url: "https://openreview.net/forum?id=QfMFVMau9m",
-      url-label: "OpenReview",
     )
   - #pub(
       "Road Surface Classification Using Co-Training Methods",
@@ -238,6 +236,12 @@
 ]
 
 #section("Academic and Professional Service")
+
+#year-group("2026")[
+  - _AAAI Conference on Artificial Intelligence (AAAI 2027)_ — Program Committee Member
+  - _Neural Information Processing Systems (NeurIPS 2026)_ — Reviewer
+  - _International Conference on Machine Learning (ICML 2026)_ — Reviewer
+]
 
 #year-group("2024")[
   - _19th International Symposium on Artificial Intelligence and Mathematics (ISAIM)_ — Organizing Committee Member, Publications and Publicity Chair

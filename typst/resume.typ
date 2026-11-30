@@ -99,7 +99,7 @@
 
 - #pub(
     "Predicting Forecast Error for the HRRR Using LSTM Neural Networks: A Comparative Study Using New York and Oklahoma State Mesonets",
-    [D. A. Evans, K. J. Sulia, N. P. Bassill, C. D. Thorncroft, *J. C. Rothenberger*, L. C. Gaudet],
+    [D. A. Evans, *J. C. Rothenberger*, K. J. Sulia, C. D. Thorncroft, N. P. Bassill],
     venue: "Weather and Forecasting (Accepted, Nov. 2026)",
   )
 - #pub(
@@ -125,8 +125,6 @@
     "CLPIPS: Calibrating Perceptual Similarity to Human Judgments in Iterative Image Regeneration",
     [K. Trinh, *J. C. Rothenberger*, S. Seidenberger, D. I. Diochnos, A. Maiti],
     venue: "TMLR (Under Review)",
-    url: "https://openreview.net/forum?id=QfMFVMau9m",
-    url-label: "OpenReview",
   )
 
 #section("Selected Projects & Service", compact: true)
@@ -151,7 +149,7 @@
   "Service",
   compact: true,
   body: [
-    19th International Symposium on AI and Mathematics (ISAIM) — Organizing Committee Member, Publications and Publicity Chair; Program Committee / Reviewer for KDD, ICML, NeurIPS, and AMS AIES.
+    19th International Symposium on AI and Mathematics (ISAIM) — Organizing Committee Member, Publications and Publicity Chair; Program Committee / Reviewer for AAAI, KDD, ICML, NeurIPS, and AMS AIES.
   ],
 )
 
