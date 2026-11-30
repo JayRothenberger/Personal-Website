@@ -40,13 +40,14 @@
 
 #entry(
   "Honeywell Aerospace",
-  right: "Minneapolis, MN",
+  right: "Torrance, CA",
   sub-left: "Advanced AI Engineer",
   sub-right: "03/2026 – Present",
   compact: true,
   body: [
-    - *Principal Investigator (PI)* on Honeywell's *QTIME* (Quality Test and Inspection Methods Expediency) project with *America Makes* (OSD ManTech), leading the development of rapid, cost-effective automated X-Ray non-destructive inspection (NDI) pipelines and fine-tuned VLMs for large additive manufacturing parts.
+    - *Principal Investigator (PI)* on Honeywell's *QTIME* (Quality Test and Inspection Methods Expediency) project with *America Makes* (OSD ManTech), leading the development of rapid, cost-effective *automated X-Ray non-destructive inspection (NDI)* pipelines and fine-tuned VLMs for large additive manufacturing parts.
     - Leading generative 3D modeling AI research and development for *automated Design for Manufacturability (DfM)* of aerospace engine parts, designing and training deep learning models for 3D geometry generation and design optimization.
+    - Co-inventor on 1 pending U.S. patent application (Honeywell Aerospace, 2026).
   ],
 )
 

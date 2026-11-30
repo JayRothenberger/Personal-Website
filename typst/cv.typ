@@ -43,7 +43,7 @@
 
 #entry(
   "Honeywell Aerospace",
-  right: "Minneapolis, MN",
+  right: "Torrance, CA",
   sub-left: "Advanced AI Engineer",
   sub-right: "03/2026 – Present",
   body: [
