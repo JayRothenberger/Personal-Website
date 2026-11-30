@@ -157,6 +157,6 @@
 
 #section("Technical Skills", compact: true)
 
-#skill-line("Languages")[Python (6+ yrs), C, C++, SQL, R, Java, LaTeX, Typst]
-#skill-line("ML & Frameworks")[PyTorch, TensorFlow, Keras, Scikit-Learn, XGBoost, NumPy, Matplotlib, Git/GitHub]
+#skill-line("Languages")[Python (9+ yrs), C, C++, SQL, R, Java, LaTeX, Typst]
+#skill-line("ML & Frameworks")[PyTorch (9+ yrs), TensorFlow (9+ yrs), Keras, Scikit-Learn, XGBoost, NumPy, Matplotlib, Git/GitHub]
 #skill-line("Domains")[Generative 3D Modeling, Vision-Language Models (VLMs), Computer Vision, Automated NDI & DfM, Semi-Supervised Learning, Distributed ML / HPC, Explainable AI]

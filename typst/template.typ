@@ -98,18 +98,22 @@
   context if target() == "html" {
     html.elem("h2", attrs: (class: "doc-section-title"))[#title]
   } else {
-    v(if compact { 0.55em } else { 0.9em })
-    block(breakable: false, sticky: true)[
+    v(if compact { 0.45em } else { 0.75em })
+    block(
+      width: 100%,
+      breakable: false,
+      sticky: true,
+      inset: (bottom: 2.5pt),
+      stroke: (bottom: 0.6pt + rule-color),
+      below: if compact { 0.35em } else { 0.5em },
+    )[
       #text(
         size: if compact { 10.2pt } else { 11pt },
         weight: "bold",
         fill: accent,
         tracking: 0.04em,
       )[#upper(title)]
-      #v(-0.55em)
-      #line(length: 100%, stroke: 0.5pt + rule-color)
     ]
-    v(if compact { 0.15em } else { 0.25em })
   }
 }
 
