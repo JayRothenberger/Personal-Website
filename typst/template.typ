@@ -16,12 +16,12 @@
     html.elem("article", attrs: (class: "typst-doc"))[#body]
   } else {
     let margin = if compact {
-      (x: 0.55in, y: 0.45in)
+      (x: 0.55in, y: 0.48in)
     } else {
       (x: 0.65in, y: 0.6in)
     }
-    let font-size = if compact { 9.2pt } else { 10pt }
-    let leading = if compact { 0.52em } else { 0.58em }
+    let font-size = if compact { 9.45pt } else { 10pt }
+    let leading = if compact { 0.55em } else { 0.58em }
 
     set page(
       paper: "us-letter",
@@ -40,12 +40,12 @@
     set par(
       justify: false,
       leading: leading,
-      spacing: if compact { 0.45em } else { 0.6em },
+      spacing: if compact { 0.52em } else { 0.6em },
     )
     set list(
       indent: 0.4em,
       body-indent: 0.45em,
-      spacing: if compact { 0.25em } else { 0.35em },
+      spacing: if compact { 0.32em } else { 0.35em },
       marker: text(fill: accent)[•],
     )
     show link: set text(fill: accent)
@@ -98,17 +98,17 @@
   context if target() == "html" {
     html.elem("h2", attrs: (class: "doc-section-title"))[#title]
   } else {
-    v(if compact { 0.45em } else { 0.75em })
+    v(if compact { 0.58em } else { 0.75em })
     block(
       width: 100%,
       breakable: false,
       sticky: true,
       inset: (bottom: 2.5pt),
       stroke: (bottom: 0.6pt + rule-color),
-      below: if compact { 0.35em } else { 0.5em },
+      below: if compact { 0.42em } else { 0.5em },
     )[
       #text(
-        size: if compact { 10.2pt } else { 11pt },
+        size: if compact { 10.5pt } else { 11pt },
         weight: "bold",
         fill: accent,
         tracking: 0.04em,
@@ -148,7 +148,7 @@
       }
     ]
   } else {
-    block(breakable: true, below: if compact { 0.5em } else { 0.75em })[
+    block(breakable: true, below: if compact { 0.54em } else { 0.75em })[
       #block(breakable: false, sticky: true, below: if body != none { 0.25em } else { 0pt })[
         #grid(
           columns: (1fr, auto),

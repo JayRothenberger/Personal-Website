@@ -128,7 +128,7 @@
     venue: "TMLR (Under Review)",
   )
 
-#section("Selected Projects & Service", compact: true)
+#section("Selected Projects", compact: true)
 
 #entry(
   "Few-Shot Road Surface Condition Classification (NYSDOT)",
@@ -146,13 +146,10 @@
   ],
 )
 
-#entry(
-  "Service",
-  compact: true,
-  body: [
-    19th International Symposium on AI and Mathematics (ISAIM) — Organizing Committee Member, Publications and Publicity Chair; Program Committee / Reviewer for AAAI, KDD, ICML, NeurIPS, and AMS AIES.
-  ],
-)
+#section("Service", compact: true)
+
+- *19th International Symposium on AI and Mathematics (ISAIM)* — Organizing Committee Member, Publications and Publicity Chair.
+- *Program Committee & Reviewer* for top AI conferences and journals, including NeurIPS, ICML, AAAI, KDD, and AMS AIES.
 
 #section("Technical Skills", compact: true)
 
